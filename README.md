@@ -2,6 +2,23 @@
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.0.6.
 
+## Kata7 Prompt
+
+```
+Kata 7 — Explicit Dependency Graph
+Task:
+Create a parent component that uses two child components.
+Constraints:
+•	Remove one import intentionally
+•	Observe compiler behavior
+•	Restore it explicitly
+Deliverable:
+•	One broken state
+•	One fixed state
+Reflection Trigger:
+Why is “implicit availability” dangerous at scale?
+```
+
 ## Development server
 
 To start a local development server, run:
