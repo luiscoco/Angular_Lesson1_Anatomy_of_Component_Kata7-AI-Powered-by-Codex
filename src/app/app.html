@@ -1,0 +1,17 @@
+<main class="kata">
+  <header>
+    <h1>Explicit Dependency Graph</h1>
+    <p>Parent renders two standalone child components.</p>
+  </header>
+
+  <section class="children">
+    <app-child-a></app-child-a>
+    <app-child-b></app-child-b>
+  </section>
+
+  <aside class="note">
+    <strong>Broken state:</strong>
+    Comment out <code>ChildBComponent</code> in <code>App</code> imports and observe
+    the unknown element error.
+  </aside>
+</main>

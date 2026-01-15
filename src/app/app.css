@@ -1,0 +1,30 @@
+.kata {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  max-width: 720px;
+  margin: 3rem auto;
+  padding: 0 1.5rem;
+  color: #0f172a;
+}
+
+.kata header h1 {
+  margin: 0 0 0.5rem;
+  font-size: 2rem;
+}
+
+.kata header p {
+  margin: 0;
+  color: #475569;
+}
+
+.children {
+  margin: 2rem 0;
+  display: grid;
+  gap: 1rem;
+}
+
+.note {
+  border-left: 4px solid #0ea5e9;
+  padding: 0.75rem 1rem;
+  background: #eef6ff;
+  color: #1e293b;
+}
